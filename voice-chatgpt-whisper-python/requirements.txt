@@ -1,0 +1,5 @@
+# Para projetos que envolve uso de Whisper e ferramentas de IA, recomendo executar no Google Colab
+# As bibliotecas abaixo são requisitas e necessitam serem baixadas enquanto o resto está presente no próprio Colab
+google-generativeai==0.8.6
+gTTS==2.5.4
+openai-whisper @ git+https://github.com/openai/whisper.git@cba3768142a28276a90f14907e4900372c0c3ee0
