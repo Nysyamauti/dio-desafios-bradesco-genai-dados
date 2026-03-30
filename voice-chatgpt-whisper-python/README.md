@@ -2,6 +2,8 @@
 
 ## Link do projeto
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nysyamauti/dio-desafios-bradesco-genai-dados/blob/main/voice-chatgpt-whisper-python/notebooks/Assistente_de_Voz_com_Whisper_e_Gemini.ipynb)
+
 ## Contexto
 <p style="text-align:justify">Este é um projeto baseado em um projeto desafio do Bootcamp "Bradesco - GenAI & Dados" na DIO, que envolve codificiação com Python para realizar:
 <ul>
